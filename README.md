@@ -104,9 +104,9 @@ See [CONTRIBUTING.md](.github/CONTRIBUTING.md) for more details.
 ## Contact
 
 - **Website**: [tailormyjob.com](https://tailormyjob.com)
-- **Email**: contact@tailormyjob.com
+- **Email**: richie.liu@tailormyjob.com
 - **Support**: support@tailormyjob.com
-- **Security Issues**: security@tailormyjob.com
+- **Security Issues**: richie.liu@tailormyjob.com
 
 ## Star History
 

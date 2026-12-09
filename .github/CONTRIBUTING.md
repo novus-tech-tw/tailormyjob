@@ -230,7 +230,7 @@ We appreciate all contributors! Contributors will be:
 ## 🤔 Questions?
 
 - 💬 [GitHub Discussions](https://github.com/tailormyjob/discussions)
-- 📧 Email: opensource@tailormyjob.com
+- 📧 Email: richie.liu@tailormyjob.com
 - 📖 [Documentation](https://docs.tailormyjob.com)
 
 ## 📄 Code of Conduct
@@ -255,7 +255,7 @@ We are committed to providing a welcoming and inclusive environment for all cont
 
 ### Enforcement
 
-Instances of unacceptable behavior may be reported to opensource@tailormyjob.com. All complaints will be reviewed and investigated promptly and fairly.
+Instances of unacceptable behavior may be reported to richie.liu@tailormyjob.com. All complaints will be reviewed and investigated promptly and fairly.
 
 ## 📜 License
 

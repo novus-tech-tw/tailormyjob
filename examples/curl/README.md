@@ -376,7 +376,7 @@ curl -D headers.txt -X POST https://api.tailormyjob.com/auth/token \
 - [Full API Documentation](../../docs/api/)
 - [cURL Documentation](https://curl.se/docs/)
 - [jq Manual](https://stedolan.github.io/jq/manual/)
-- [Support](mailto:api-support@tailormyjob.com)
+- [Support](mailto:richie.liu@tailormyjob.com)
 
 ## License
 

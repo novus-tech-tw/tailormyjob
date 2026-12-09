@@ -4,7 +4,7 @@
 
 TailorMyJob provides a RESTful API for developers to integrate resume analysis capabilities into their applications. The API is available for **Enterprise plan** customers.
 
-> **Note**: API access is currently limited to Enterprise customers. [Contact us](mailto:sales@tailormyjob.com) for API access.
+> **Note**: API access is currently limited to Enterprise customers. [Contact us](mailto:richie.liu@tailormyjob.com) for API access.
 
 ## Base URLs
 
@@ -401,7 +401,7 @@ See the [examples directory](../../examples/) for complete integration examples:
 - [Postman Collection](https://www.postman.com/tailormyjob/workspace)
 
 ### Contact
-- **Email**: api-support@tailormyjob.com
+- **Email**: richie.liu@tailormyjob.com
 - **Slack**: [Join our developer community](https://tailormyjob.slack.com)
 - **Status**: [status.tailormyjob.com](https://status.tailormyjob.com)
 

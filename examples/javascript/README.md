@@ -298,7 +298,7 @@ app.post('/webhook', (req, res) => {
 
 - [Full API Documentation](../../docs/api/)
 - [TailorMyJob Dashboard](https://tailormyjob.com/dashboard)
-- [Support](mailto:api-support@tailormyjob.com)
+- [Support](mailto:richie.liu@tailormyjob.com)
 
 ## License
 

@@ -413,7 +413,7 @@ pip install -r requirements.txt
 - [Full API Documentation](../../docs/api/)
 - [Python Requests Documentation](https://requests.readthedocs.io/)
 - [TailorMyJob Dashboard](https://tailormyjob.com/dashboard)
-- [Support](mailto:api-support@tailormyjob.com)
+- [Support](mailto:richie.liu@tailormyjob.com)
 
 ## License
 

@@ -221,7 +221,7 @@ Ready to experience these results yourself?
 Have a unique use case not listed here?
 
 **Contact Us:**
-- 📧 Email: sales@tailormyjob.com
+- 📧 Email: richie.liu@tailormyjob.com
 - 💬 Chat: [tailormyjob.com](https://tailormyjob.com)
 - 📅 Demo: [Schedule a call](https://calendly.com/tailormyjob)
 
