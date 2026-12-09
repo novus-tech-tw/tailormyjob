@@ -162,7 +162,7 @@ Not yet, but our website is fully mobile-responsive. A native app is in our road
 
 ### Do you have an API?
 
-Yes! API access is available for Enterprise customers. [Contact us](mailto:sales@tailormyjob.com) for details.
+Yes! API access is available for Enterprise customers. [Contact us](mailto:richie.liu@tailormyjob.com) for details.
 
 ### Can I integrate TailorMyJob into my platform?
 
@@ -245,7 +245,7 @@ We appreciate bug reports! Please:
 
 We love feedback! Submit feature requests:
 - [GitHub Discussions](https://github.com/tailormyjob/discussions)
-- Email: feedback@tailormyjob.com
+- Email: richie.liu@tailormyjob.com
 - In-app feedback button
 
 ## Billing & Subscriptions

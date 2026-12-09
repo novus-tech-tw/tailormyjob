@@ -110,7 +110,7 @@ Whether you're an individual job seeker or an enterprise organization, we have a
 - Educational institutions
 - Enterprise organizations
 
-[Contact Sales →](mailto:sales@tailormyjob.com)
+[Contact Sales →](mailto:richie.liu@tailormyjob.com)
 
 ---
 
@@ -184,7 +184,7 @@ Yes! Pro plan includes a 14-day free trial. No credit card required.
 
 ### What if I need more than Enterprise features?
 
-We offer custom solutions for large organizations. [Contact us](mailto:sales@tailormyjob.com) to discuss your needs.
+We offer custom solutions for large organizations. [Contact us](mailto:richie.liu@tailormyjob.com) to discuss your needs.
 
 ### Do prices include tax?
 
@@ -233,7 +233,7 @@ Receive AI-powered analysis and recommendations
 Not sure which plan is right for you?
 
 **Contact Us:**
-- 📧 Email: sales@tailormyjob.com
+- 📧 Email: richie.liu@tailormyjob.com
 - 💬 Live Chat: [tailormyjob.com](https://tailormyjob.com)
 - 📅 Schedule Demo: [Book a call](https://calendly.com/tailormyjob)
 
@@ -272,7 +272,7 @@ Not sure which plan is right for you?
 
 ## Ready to Land Your Dream Job?
 
-[Get Started Free](https://tailormyjob.com/signup) • [Start Pro Trial](https://tailormyjob.com/signup?plan=pro) • [Contact Sales](mailto:sales@tailormyjob.com)
+[Get Started Free](https://tailormyjob.com/signup) • [Start Pro Trial](https://tailormyjob.com/signup?plan=pro) • [Contact Sales](mailto:richie.liu@tailormyjob.com)
 
 **30-Day Money-Back Guarantee • No Credit Card Required for Free Plan**
 

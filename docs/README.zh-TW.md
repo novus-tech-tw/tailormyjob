@@ -105,9 +105,9 @@ A: 可以，你可以隨時取消，不收取任何取消費用。
 ## 聯繫我們
 
 - **網站**: [tailormyjob.com](https://tailormyjob.com)
-- **Email**: contact@tailormyjob.com
+- **Email**: richie.liu@tailormyjob.com
 - **客服**: support@tailormyjob.com
-- **安全問題**: security@tailormyjob.com
+- **安全問題**: richie.liu@tailormyjob.com
 
 ## Star 歷史
 

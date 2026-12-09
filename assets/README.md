@@ -221,7 +221,7 @@ Contact the design team for:
 - Video production
 - Diagram design
 
-Email: design@tailormyjob.com
+Email: richie.liu@tailormyjob.com
 
 ---
 

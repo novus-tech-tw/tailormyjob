@@ -83,4 +83,4 @@ No action required. All beta users have been automatically migrated.
 
 Have feedback about these changes? Let us know:
 - [Submit an Issue](https://github.com/tailormyjob/tailormyjob/issues)
-- Email: feedback@tailormyjob.com
+- Email: richie.liu@tailormyjob.com
